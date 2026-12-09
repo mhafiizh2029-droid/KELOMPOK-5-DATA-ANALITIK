@@ -1,0 +1,7 @@
+{
+  "name": "kelompok-5-data-analitik",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
+}
